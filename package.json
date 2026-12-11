@@ -1,0 +1,42 @@
+{
+  "name": "netflow-hotspot-manager",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local Windows Mobile Hotspot manager with live telemetry, client controls, download throttling, and an independent congestion simulator.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:dev:vite\"",
+    "dev:vite": "vite",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "server": "tsx server/index.js",
+    "dev:full": "npm run dev"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "autoprefixer": "^10.4.21",
+    "better-sqlite3": "latest",
+    "concurrently": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "lucide-react": "latest",
+    "net-snmp": "latest",
+    "postcss": "^8.5.6",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "recharts": "latest",
+    "systeminformation": "latest",
+    "tailwindcss": "^3.4.17",
+    "vite": "latest",
+    "ws": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
